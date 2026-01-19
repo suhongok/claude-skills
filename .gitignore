@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Packaged skills (원본 폴더만 관리)
+*.skill
